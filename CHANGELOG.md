@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10
+
+- `comchatx.builds` no longer lists `cx-feishu`, `cx-keepa`, `cx-amazon-seller`: nothing in the package uses them.
+
 ## 0.1.9
 
 - The tile's mark on the Plugins page is the signed drawing.
