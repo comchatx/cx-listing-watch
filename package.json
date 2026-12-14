@@ -1,6 +1,6 @@
 {
   "name": "@comchatx/cx-listing-watch",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Has cx check listings regularly and say what needs changing.",
   "license": "MIT",
   "author": "ComChatX",
@@ -25,7 +25,14 @@
     "builds": [
       "@comchatx/cx-schedule",
       "cx-listing-playbook",
-      "cx-amazon-sp-api"
+      {
+        "on": "cx-amazon-sp-api",
+        "need": "required",
+        "why": {
+          "en": "Reads your listings and sends changes.",
+          "zh": "用于读取 listing，并提交修改。"
+        }
+      }
     ],
     "skills": {
       "watch-instruction": {

@@ -35,7 +35,7 @@ it("the template's body is its description word for word, then the seller's own 
 it("is @comchatx/cx-listing-watch; the Plugins page installs every borrowed plugin from builds, and needs names cx-schedule alone", () => {
   expect([manifest()["name"], manifest()["repository"]["url"]]).toEqual(["@comchatx/cx-listing-watch", "git+https://github.com/comchatx/cx-listing-watch.git"]);
   expect(manifest()["comchatx"]["needs"]).toEqual(["@comchatx/cx-schedule"]);
-  expect(manifest()["comchatx"]["builds"]).toEqual(["@comchatx/cx-schedule", "cx-listing-playbook", "cx-amazon-sp-api"]);
+  expect(manifest()["comchatx"]["builds"]).toEqual(["@comchatx/cx-schedule", "cx-listing-playbook", { on: "cx-amazon-sp-api", need: "required", why: { en: "Reads your listings and sends changes.", zh: "用于读取 listing，并提交修改。" } }]);
   expect(manifest()["pi"]).toEqual({ skills: ["./skills"], prompts: ["./prompts"] });
   for (const field of ["dependencies", "bundleDependencies", "bundledDependencies"]) expect(manifest()[field], field).toBeUndefined();
 });

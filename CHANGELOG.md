@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11
+
+- `comchatx.builds` gives `cx-amazon-sp-api` its `why`: "Reads your listings and sends changes." / 「用于读取 listing，并提交修改。」 No other entry changes.
+
 ## 0.1.10
 
 - `comchatx.builds` no longer lists `cx-feishu`, `cx-keepa`, `cx-amazon-seller`: nothing in the package uses them.
