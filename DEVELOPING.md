@@ -2,7 +2,7 @@
 
 What a seller reads is `README.md`, which npm and the Plugins page show. This page is for whoever works on the package.
 
-A [pi](https://pi.dev) package for a [ComChatX](https://comchatx.com) box that carries one prompt template, `prompts/listing-watch.md`: the seller's standing instruction for watching listings, written from the seller's own words, kept on a schedule and reported where the seller says. It carries no skill, extension or script. How to check and how to fix are the model's, with the skills of the plugins it uses; the template holds only the seller's half: the goal, when to look, what may be changed unasked, where to report, and when to hand over (the roadmap's §15, Jack 2026-10-16).
+A [pi](https://pi.dev) package for a [ComChatX](https://comchatx.com) box that carries one prompt template, `prompts/listing-watch.md`: the seller's standing instruction for watching listings, written from the seller's own words, kept on a schedule and reported where the seller says. It carries no skill, extension or script. How to check and how to fix are the model's, with the skills of the plugins it uses; the template holds only the seller's half: the goal, when to look, what may be changed unasked, where to report, and when to hand over (the roadmap's §15, ruled 2026-10-16).
 
 ## What it needs
 
