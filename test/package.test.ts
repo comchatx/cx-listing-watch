@@ -42,7 +42,9 @@ it("is @comchatx/cx-listing-watch; the Plugins page installs every borrowed plug
 
 it("the tarball holds the template, the skill, the README and the licence alone", () => {
   const out = scratch();
-  const [packed] = JSON.parse(execFileSync("npm", ["pack", "--dry-run", "--json", "--ignore-scripts", "--pack-destination", out], { cwd: ROOT, encoding: "utf8" })) as { files: { path: string }[] }[];
+  // npm answers a list of packages or, in newer versions, an object of them.
+  const answer = JSON.parse(execFileSync("npm", ["pack", "--dry-run", "--json", "--ignore-scripts", "--pack-destination", out], { cwd: ROOT, encoding: "utf8" })) as { files: { path: string }[] }[] | Record<string, { files: { path: string }[] }>;
+  const [packed] = Array.isArray(answer) ? answer : Object.values(answer);
   expect(packed!.files.map((file) => file.path).sort()).toEqual(["LICENSE", "README.md", "README.zh-CN.md", "package.json", "prompts/listing-watch.md", "skills/watch-instruction/SKILL.md"]);
 }, 60_000);
 
